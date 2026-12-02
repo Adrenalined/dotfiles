@@ -1,10 +1,10 @@
 # Windows Terminal
 
-Color schemes for Windows Terminal, loaded as JSON fragments (one scheme per file)
+Color schemes for Windows Terminal, loaded as JSON fragments (one scheme per file).
 
 ## What's here
 
-| Path | Purpose |
+| File | Purpose |
 |------|---------|
 | `gruvbox-dark-theme.json` | Gruvbox Dark color scheme |
 

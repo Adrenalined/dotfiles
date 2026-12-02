@@ -1,0 +1,12 @@
+! Title: Adrenalined Filter
+! Description: Personal cosmetic filters for uBlock Origin and uBlock Origin Lite
+! Homepage: https://github.com/Adrenalined/dotfiles
+! Expires: 1 day
+
+! Remove PoE Fandom/Fextralife searches from Google
+google.*##.MjjYud:has(a[href*="pathofexile.fandom.com"])
+google.*##.MjjYud:has(a[href*="pathofexile2.wiki.fextralife.com"])
+google.*##.MjjYud:has(a[href*="game8.co"])
+
+! aotc.gg - Remove the RestedXP banner
+aotc.gg##a[href*="restedxp.com"]
