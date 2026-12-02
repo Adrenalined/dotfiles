@@ -8,6 +8,10 @@ google.*##.MjjYud:has(a[href*="pathofexile.fandom.com"])
 google.*##.MjjYud:has(a[href*="pathofexile2.wiki.fextralife.com"])
 google.*##.MjjYud:has(a[href*="game8.co"])
 
+! google - remove google login on sites (reddit only, a universal version commented out)
+||accounts.google.com/gsi/*$xhr,script,3p,domain=reddit.com
+! ||accounts.google.com/gsi/*$xhr,script,3p
+
 ! aotc.gg - remove the RestedXP banner
 aotc.gg##a[href*="restedxp.com"]
 
@@ -26,6 +30,3 @@ filterblade.xyz###leftSideContainer
 
 ! was used to fix slow load times
 ! www.youtube.com##+js(nano-stb, resolve(1), *, 0.001)
-
-! remove google login on sites
-! ||accounts.google.com/gsi/*$xhr,script,3p
