@@ -8,7 +8,7 @@ google.*##.MjjYud:has(a[href*="pathofexile.fandom.com"])
 google.*##.MjjYud:has(a[href*="pathofexile2.wiki.fextralife.com"])
 google.*##.MjjYud:has(a[href*="game8.co"])
 
-! google - remove google login on sites (reddit only, a universal version commented out)
+! google - remove google login on sites (universal version commented out below)
 ||accounts.google.com/gsi/*$xhr,script,3p,domain=reddit.com
 ! ||accounts.google.com/gsi/*$xhr,script,3p
 
