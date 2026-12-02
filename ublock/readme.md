@@ -16,7 +16,7 @@ Custom filters and settings backups for uBlock Origin (uBO) and uBlock Origin Li
 as an external filter list using its raw URL:
 
 ```
-https://raw.githubusercontent.com/Adrenalined/dotfiles/main/ublock-origin/filters.txt
+https://raw.githubusercontent.com/Adrenalined/dotfiles/main/ublock/filters.txt
 ```
 
 The `! Expires: 1 day` header asks uBO to check for updates daily. uBOL may
