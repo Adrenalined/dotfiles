@@ -1,5 +1,5 @@
 ! Title: Adrenalined Filter
-! Description: Personal cosmetic filters for uBlock Origin and uBlock Origin Lite
+! Description: Personal filters for uBlock Origin and uBlock Origin Lite
 ! Homepage: https://github.com/Adrenalined/dotfiles
 ! Expires: 1 day
 
