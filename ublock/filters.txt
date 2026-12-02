@@ -3,10 +3,30 @@
 ! Homepage: https://github.com/Adrenalined/dotfiles
 ! Expires: 1 day
 
-! google.com - Remove PoE Fandom/Fextralife/Game8 from search results
+! google.com - remove PoE Fandom/Fextralife/Game8 from search results, alternate version below
 google.*##.MjjYud:has(a[href*="pathofexile.fandom.com"])
 google.*##.MjjYud:has(a[href*="pathofexile2.wiki.fextralife.com"])
 google.*##.MjjYud:has(a[href*="game8.co"])
 
-! aotc.gg - Remove the RestedXP banner
+
+! aotc.gg - remove the RestedXP banner
 aotc.gg##a[href*="restedxp.com"]
+
+! filterblade.xyz - remove side ad container (rule says left, visually it's right)
+www.filterblade.xyz###leftSideContainer
+
+! misc - misc filters that were used at one point, alternate versions, or deprecated
+
+! alternate filter if ahref ever breaks
+! google.*##.MjjYud:has(cite:has-text(pathofexile.fandom.com))
+! google.*##.MjjYud:has(cite:has-text(pathofexile2.wiki.fextralife.com))
+! google.*##.MjjYud:has(cite:has-text(game8.co))
+
+! dont remember
+! www.reddit.com##+js(aeld, mousedown, isSelectionOutOfRange)
+
+! was used to fix slow load times
+! www.youtube.com##+js(nano-stb, resolve(1), *, 0.001)
+
+! remove google login on sites
+! ||accounts.google.com/gsi/*$xhr,script,3p
