@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/Adrenalined/dotfiles
 ! Expires: 1 day
 
-! Remove PoE Fandom/Fextralife searches from Google
+! google.com - Remove PoE Fandom/Fextralife/Game8 from search results
 google.*##.MjjYud:has(a[href*="pathofexile.fandom.com"])
 google.*##.MjjYud:has(a[href*="pathofexile2.wiki.fextralife.com"])
 google.*##.MjjYud:has(a[href*="game8.co"])
